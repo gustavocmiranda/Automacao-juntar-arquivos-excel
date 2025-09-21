@@ -1,22 +1,19 @@
-# Data Engineering Project Template
+## Visão do projeto
 
-This is a template you can use for your next data engineering portfolio project. To copy it, log into GitHub and click on the **Use this template** button above.
+Este projeto é uma aplicação de automação desenvolvida para simplificar e agilizar a consolidação de múltiplos arquivos de faturas. A ferramenta foi criada para resolver o desafio comum de unificar, manual e repetitivamente, dados financeiros espalhados por diversos documentos.
 
-![GitHub use this template button](use-this-template-button.png)
+Com uma interface gráfica simples construída em Python com Tkinter, o usuário precisa apenas:
 
-## Overview
+Selecionar a pasta de origem contendo os arquivos.
 
-Here you want to write a short overview of the goals of your project and how it works at a high level. If possible, include one or two images of the end product and architecture diagram (see examples below). diagrams.net is a great tool for creating architecture diagrams.
+Escolher a pasta de destino para salvar o resultado.
 
-### Data Visualization
+A aplicação lê, combina e exporta todos os dados em um único arquivo consolidado, demonstrando na prática como pequenas automações podem economizar tempo, reduzir erros e aumentar a eficiência em tarefas do dia a dia.
 
-![Example dashboard image](example-dashboard.png)
 
-### Data Architecture
+### Arquitetura
 
-![Example architecture image](example-architecture.png)
-
-If you decide to include this, you should also talk a bit about why you chose the architecture and tools you did for this project.
+![Example architecture image](images/diagrama.png)
 
 ## Prerequisites
 
@@ -35,10 +32,14 @@ Replace the example step-by-step instructions with your own.
 3. Make sure it's running properly by checking z
 4. To clean up at the end, run script: `python cleanup.py`
 
-## Lessons Learned
+## Lições aprendidas
 
-It's good to reflect on what you learned throughout the process of building this project. Here you might discuss what you would have done differently if you had more time/money/data. Did you end up choosing the right tools or would you try something else next time?
+O maior aprendizado deste projeto foi a transição da teoria para a prática, ao transformar um problema real do meu estágio em uma solução funcional do zero.
 
-## Contact
+Ficou claro que não são necessárias soluções complexas para gerar um grande impacto. Ao desenvolver a interface, o foco foi na simplicidade e na experiência do usuário final, que precisa de uma ferramenta rápida e intuitiva.
 
-Please feel free to contact me if you have any questions at: LinkedIn, Twitter
+No fim, o projeto consolidou a habilidade mais importante: enxergar em tarefas rotineiras uma oportunidade para aplicar a tecnologia e simplificar o trabalho humano.
+
+## Contato
+
+Fique a vontade para me contactar por Linkedin ou por email!
