@@ -13,7 +13,7 @@ class App:
     def __init__(self, root):
         self.root = root
         self.root.title("Consolidador de Faturas")
-        self.root.geometry("350x300")
+        self.root.geometry("400x300")
         self.root.resizable(False, False)
 
         self.source_path = tk.StringVar()

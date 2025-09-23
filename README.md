@@ -15,22 +15,28 @@ A aplicação lê, combina e exporta todos os dados em um único arquivo consoli
 
 ![Example architecture image](images/diagrama.png)
 
-## Prerequisites
+## Como rodar o projeto
 
-Directions or anything needed before running the project.
+Para rodar o projeto, certifique-se de ter o **Git** e o **pyenv** instalados. Depois, basta seguir os comandos abaixo no seu terminal.
 
-- Prerequisite 1
-- Prerequisite 2
-- Prerequisite 3
+```bash
+# 1. Clone o repositório e entre na pasta
+git clone https://github.com/gustavocmiranda/Automacao-juntar-arquivos-excel
+cd Automacao-juntar-arquivos-excel
 
-## How to Run This Project
+# 2. Instale a versão do Python (definida no .python-version)
+pyenv install
 
-Replace the example step-by-step instructions with your own.
+# 3. Crie e ative o ambiente virtual
+python3 -m venv venv
+source venv/bin/activate
 
-1. Install x packages
-2. Run command: `python x`
-3. Make sure it's running properly by checking z
-4. To clean up at the end, run script: `python cleanup.py`
+# 4. Instale as dependências
+pip install -r requirements.txt
+
+# 5. Execute a aplicação
+python main.py
+```
 
 ## Lições aprendidas
 
