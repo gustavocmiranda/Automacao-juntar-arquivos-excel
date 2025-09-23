@@ -38,6 +38,20 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## Gerando o Executável
+
+Com o ambiente virtual (venv) ativado, siga os passos:
+
+Instale o PyInstaller
+
+```bash
+pip install pyinstaller
+
+pyinstaller --name="Consolidador" --windowed --onedir main.py
+```
+
+Seu aplicativo final estará pronto para uso na pasta dist/Consolidador.
+
 ## Lições aprendidas
 
 O maior aprendizado deste projeto foi a transição da teoria para a prática, ao transformar um problema real do meu estágio em uma solução funcional do zero.
